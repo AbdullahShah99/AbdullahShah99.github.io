@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abdullah Shah | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f9;--card:#fff;--ink:#12233d;--mute:#53647c;--teal:#0b7a75;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1a2b;--card:#16263d;--ink:#e8eef6;--mute:#a7b6cb;--teal:#4cc9c0;--on:#08201f}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:24px}header{padding:56px 0 24px}
+h1{font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.1}h2{margin:40px 0 16px}header p{max-width:36em;margin-top:12px}
+a{color:var(--teal)}nav{display:flex;gap:16px;flex-wrap:wrap}
+button,.btn{font:inherit;border:1px solid var(--teal);background:none;color:var(--teal);padding:8px 16px;border-radius:6px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],.btn{background:var(--teal);color:var(--on)}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+article{background:var(--card);padding:20px;border-radius:8px;border-top:3px solid var(--teal)}article[hidden]{display:none}
+h3{font-size:1.1rem;line-height:1.3}.m{color:var(--mute);font-size:.9rem;margin:6px 0}dt{font-weight:600;margin-top:12px}
+</style></head><body><main>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header><h1>Abdullah Shah</h1><p>I build software, machine learning models and secure networks. Computer Science undergraduate in Karachi, looking for an internship or entry-level role.</p>
+<p><a class="btn" href="Abdullah_Shah_Resume.pdf" download>Download resume</a></p></header>
+<h2 id="projects">Projects</h2><div class="f"><button data-f="" aria-pressed="true">All</button><button data-f="web" aria-pressed="false">Web and software</button><button data-f="ai" aria-pressed="false">AI / ML</button><button data-f="net" aria-pressed="false">Networks</button></div>
+<div class="g"><article data-c="ai web"><h3>AI-Powered Meeting Summarizer</h3><p class="m">2026</p><p>Turns meeting audio into text, summaries and action items with a local LLM; saves history and task deadlines.</p><p class="m">Python, Streamlit, Faster-Whisper, Ollama, SQLite</p></article><article data-c="net"><h3>SmartShield IoT Network Security</h3><p class="m">2026</p><p>A segmented network for four departments with VLANs and ACLs, tested to block IoT and test devices from admin resources.</p><p class="m">Cisco Packet Tracer, VLAN, ACL, DHCP, DNS</p></article><article data-c="ai"><h3>Speaker Identification System</h3><p class="m">2026</p><p>48 audio features from 189 recordings of 9 speakers. Random Forest performed best at 98.15%, with unknown-speaker detection.</p><p class="m">MATLAB, SVM, KNN, Random Forest</p></article><article data-c="net"><h3>Secure University Wireless Network</h3><p class="m">2026</p><p>University-wide wireless design with role-based access, WPA2-Enterprise authentication and firewall rules.</p><p class="m">WPA2-Enterprise, VLAN, Firewall, Packet Tracer</p></article><article data-c="ai"><h3>Disease Prediction System</h3><p class="m">2025</p><p>Predicts diseases from symptoms; handles class imbalance and is evaluated with F1-score and confusion matrices.</p><p class="m">Python, scikit-learn, Pandas</p></article><article data-c="web"><h3>Smart Housing Management System</h3><p class="m">2024</p><p>Back-end logic for property management, with billing and maintenance modules built on OOP principles.</p><p class="m">Java, OOP, System design</p></article></div>
+<h2 id="skills">Skills</h2><dl><dt>Web development</dt><dd>HTML, CSS, Bootstrap, React, PHP, Laravel, WordPress, REST API development</dd><dt>Programming</dt><dd>Python, Java, C++, SQL, MATLAB, PHP</dd><dt>AI and data</dt><dd>scikit-learn, Pandas, NumPy, model evaluation, data preprocessing</dd><dt>Networks and security</dt><dd>VLANs, ACLs, DHCP, DNS, WPA2-Enterprise, firewalls, Cisco Packet Tracer</dd><dt>Tools</dt><dd>Linux, SQLite, Streamlit</dd></dl>
+<h2 id="education">Education</h2><h3>BS Computer Science, Salim Habib University</h3><p class="m">Sep 2023 to present, 6th semester</p><h3>FSc Pre-Engineering, Meritorious Science College</h3><p class="m">2021 to 2023</p>
+<h2 id="contact">Contact</h2><p><a href="mailto:abdullahxh53@gmail.com">abdullahxh53@gmail.com</a><br><a href="https://github.com/AbdullahShah99">github.com/AbdullahShah99</a></p>
+</main><script>
+const B=document.querySelectorAll('button');B.forEach(b=>b.onclick=()=>{B.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('article').forEach(a=>a.hidden=!!b.dataset.f&&!a.dataset.c.split(' ').includes(b.dataset.f))})
+</script></body></html>
