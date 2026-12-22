@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abdullah Shah | Software, AI and Networks</title>
+<meta name="description" content="Computer Science student in Karachi building web apps, AI tools and secure networks.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#140f1a;--card:#1f1828;--line:#3d3049;--ink:#faf5ef;--mute:#bdb0c4;--a:#f5b95f;--b:#f0718a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:radial-gradient(600px at var(--x,80%) var(--y,10%),#9b3d6b30,transparent),var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08}a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:#140f1acc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;min-height:66px;flex-wrap:wrap;gap:8px}nav span{display:flex;gap:20px;color:var(--mute);font-size:.92rem}
+#bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--a),var(--b));z-index:9}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;min-height:88vh}
+h1{font-size:clamp(2.6rem,6.4vw,5.2rem);letter-spacing:-.03em}h1 em{font-style:normal;display:block;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);font-size:1.1rem;margin:24px 0;max-width:34em}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;border:1px solid var(--line);font:600 1rem Inter,sans-serif;margin:0 8px 8px 0;transition:.25s;background:none;color:var(--ink);cursor:pointer}
+.btn:hover{transform:translateY(-3px);border-color:var(--a)}.main,[aria-pressed=true]{background:var(--a);color:#2a1703;border-color:var(--a)}
+.orb{position:relative;aspect-ratio:1;max-width:420px;width:100%;margin:auto}
+.orb i{position:absolute;inset:0;border:1px solid var(--line);border-radius:50%;animation:spin 18s linear infinite}.orb i:nth-child(2){inset:17%;animation:spin 12s linear infinite reverse}
+.orb i::after{content:"";position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 24px 6px #f5b95f66}
+.orb b{position:absolute;inset:32%;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));color:#140f1a;display:grid;place-items:center;font:700 3rem "Space Grotesk",sans-serif;box-shadow:0 0 80px #f0718a66}
+@keyframes spin{to{rotate:360deg}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);text-align:center;padding:24px 0;gap:12px}.stats b{display:block;font:700 2.2rem "Space Grotesk",sans-serif;color:var(--a)}.stats span{color:var(--mute);font-size:.9rem}
+section{padding-top:110px}h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:28px}
+.p{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;margin-top:24px}.p[hidden]{display:none}.p:hover{border-color:var(--b)}
+.p h3{font-size:1.8rem;margin:6px 0 14px}.p p{margin-bottom:10px;color:var(--mute)}.p b{color:var(--ink)}small{color:var(--a)}
+.flow{list-style:none;padding:24px;display:grid;gap:22px;align-content:center;background:#140f1a;border-radius:18px}
+.flow li{position:relative;border:1px solid var(--line);border-radius:12px;padding:9px;text-align:center;animation:glow 4s calc(var(--i)*1s) infinite}
+.flow li+li::before{content:"";position:absolute;left:50%;top:-23px;height:22px;border-left:2px dashed var(--line)}
+@keyframes glow{0%,25%{border-color:var(--a);background:#f5b95f22;box-shadow:0 0 22px #f5b95f44}35%,100%{box-shadow:none}}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:20px}.s{border-top:2px solid var(--b);padding-top:16px}.s p{color:var(--mute)}
+.end{margin-top:110px;background:linear-gradient(135deg,#2a1c33,#431f37);border-radius:28px;padding:48px 28px;text-align:center}.end p{margin:0 0 24px;color:var(--mute)}
+footer{padding:40px 0;color:var(--mute);text-align:center}
+.r{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s}.r.in,html:not(.js) .r{opacity:1;translate:0}
+@media(max-width:760px){.hero,.p,.g{grid-template-columns:1fr}.hero{padding-top:40px}.p{padding:20px}nav span{gap:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;translate:0}}
+.type{margin-top:18px;font:600 1.3rem "Space Grotesk",sans-serif;color:var(--a);min-height:1.7em}.type span{border-right:2px solid;padding-right:3px}
+.hero>div>*{animation:up .9s both}.hero>div>h1{animation-delay:.1s}.hero .type{animation-delay:.25s}.hero>div>p{animation-delay:.4s}.hero>div>.btn{animation-delay:.55s}
+@keyframes up{from{opacity:0;translate:0 30px}}
+.orb b{animation:float 5s ease-in-out infinite}@keyframes float{50%{translate:0 -12px}}
+.tape{overflow:hidden;margin-top:40px;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}.tape div{display:flex;width:max-content;animation:run 28s linear infinite}.tape span{padding-right:48px;color:var(--mute);white-space:nowrap}@keyframes run{to{translate:-50% 0}}
+.p.r{transition:opacity .8s,translate .8s,transform .2s,border-color .3s,box-shadow .3s}.p:hover{box-shadow:0 24px 60px #0007}
+nav span a{transition:color .3s;border-bottom:2px solid transparent}nav span a:hover,nav span a.on{color:var(--a);border-color:var(--a)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+</style></head><body><script>document.documentElement.className='js'</script><div id="bar"></div>
+<nav><div class="w"><a class="logo" href="#top">Abdullah Shah</a><span><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></span></div></nav>
+<main class="w" id="top"><div class="hero"><div><h1>I build software<em>that thinks and stays secure.</em></h1><div class="type" aria-hidden="true"><span id="t">Web development</span></div><p>I turn ideas into working software, from local AI tools to segmented, access-controlled networks.</p><a class="btn main" href="#work">See my work</a><a class="btn" href="Abdullah_Shah_Resume.pdf" download>Download resume</a></div><div class="orb" aria-hidden="true"><i></i><i></i><b>AS</b></div></div>
+<div class="stats"><div><b>6</b><span>projects</span></div><div><b>98.15%</b><span>speaker ID accuracy</span></div><div><b>3</b><span>focus areas</span></div></div>
+<div class="tape" aria-hidden="true"><div><span>Python</span><span>React</span><span>Laravel</span><span>Java</span><span>Machine learning</span><span>VLANs</span><span>Linux</span><span>SQL</span><span>Python</span><span>React</span><span>Laravel</span><span>Java</span><span>Machine learning</span><span>VLANs</span><span>Linux</span><span>SQL</span></div></div><section id="work"><h2>Selected work</h2><button class="btn" data-f="" aria-pressed="true">All</button><button class="btn" data-f="web" aria-pressed="false">Software</button><button class="btn" data-f="ai" aria-pressed="false">AI / ML</button><button class="btn" data-f="net" aria-pressed="false">Networks</button><article class="p r" data-c="ai"><div><small>AI Meeting Summarizer · 2026</small><h3>Meetings into notes and tasks</h3><p><b>Problem.</b> Notes and action items get lost after a meeting.</p><p><b>What I built.</b> Records mic or system audio, transcribes it, summarises with a local LLM and tracks deadlines.</p><small>Python, Streamlit, SQLite, Ollama</small></div><ol class="flow"><li style="--i:0">Audio</li><li style="--i:1">Whisper</li><li style="--i:2">Qwen 2.5</li><li style="--i:3">Tasks</li></ol></article><article class="p r" data-c="net"><div><small>SmartShield · 2026</small><h3>An IoT network that stays in its lane</h3><p><b>Problem.</b> IoT and test devices should not reach admin resources.</p><p><b>What I built.</b> Four departments on separate VLANs, ACL rules verified with test cases, six IoT devices on one dashboard.</p><small>Cisco Packet Tracer, DHCP, DNS</small></div><ol class="flow"><li style="--i:0">IoT</li><li style="--i:1">VLAN</li><li style="--i:2">ACL</li><li style="--i:3">Admin safe</li></ol></article><article class="p r" data-c="ai"><div><small>Speaker Identification · 2026</small><h3>Knowing who is speaking</h3><p><b>Problem.</b> Identify a speaker from audio and reject unknown voices.</p><p><b>What I built.</b> 48 features from 189 recordings of 9 speakers. Random Forest reached 98.15%, ahead of SVM and KNN.</p><small>MATLAB, machine learning</small></div><ol class="flow"><li style="--i:0">Voice</li><li style="--i:1">48 features</li><li style="--i:2">Forest</li><li style="--i:3">Speaker</li></ol></article><article class="p r" data-c="net"><div><small>Wireless Network · 2026</small><h3>Secure Wi-Fi for a university</h3><p><b>Problem.</b> A campus network has to protect sensitive user data.</p><p><b>What I built.</b> VLAN segmentation, role-based access, WPA2-Enterprise authentication and firewall rules.</p><small>Packet Tracer, computer networks</small></div><ol class="flow"><li style="--i:0">User</li><li style="--i:1">WPA2</li><li style="--i:2">Role VLAN</li><li style="--i:3">Firewall</li></ol></article><article class="p r" data-c="ai"><div><small>Disease Prediction · 2025</small><h3>From symptoms to a prediction</h3><p><b>Problem.</b> Predict likely disease from patient symptoms.</p><p><b>What I built.</b> Cleaned medical datasets, handled class imbalance and checked results with F1-score and confusion matrices.</p><small>Python, scikit-learn, Pandas</small></div><ol class="flow"><li style="--i:0">Symptoms</li><li style="--i:1">Cleaning</li><li style="--i:2">Model</li><li style="--i:3">Result</li></ol></article><article class="p r" data-c="web"><div><small>Smart Housing · 2024</small><h3>Simpler property management</h3><p><b>Problem.</b> Billing and maintenance need to stay organised.</p><p><b>What I built.</b> Back-end logic split into clear modules using object-oriented design.</p><small>Java, OOP</small></div><ol class="flow"><li style="--i:0">Property</li><li style="--i:1">Billing</li><li style="--i:2">Repairs</li><li style="--i:3">Records</li></ol></article></section>
+<section id="skills"><h2>What I work with</h2><div class="g"><div class="s r"><h3>Web and backend</h3><p>React, Laravel, PHP, WordPress, REST API development, Bootstrap, HTML, CSS</p></div><div class="s r"><h3>AI and data</h3><p>Python, scikit-learn, Pandas, NumPy, model evaluation</p></div><div class="s r"><h3>Networks and security</h3><p>VLANs, ACLs, DHCP, DNS, WPA2-Enterprise, firewalls, Linux</p></div><div class="s r"><h3>Programming</h3><p>Java, C++, SQL, MATLAB, object-oriented design</p></div></div></section>
+<section id="about" class="r"><h2>About me</h2><p>I am a 6th-semester BS Computer Science student at Salim Habib University, with a focus on software, AI and networks. My project work includes an AI meeting summarizer built on a local LLM, a speaker identification model that reached 98.15% accuracy, and SmartShield, an IoT network design that protects admin resources with VLANs and ACLs.</p><p>I enjoy debugging, writing clean modular code and learning quickly. I speak English and Urdu.</p></section>
+<div class="end r" id="contact"><h2>Let’s work together</h2><p>Have a project in mind? Send me an email.</p><a class="btn main" href="mailto:abdullahxh53@gmail.com">abdullahxh53@gmail.com</a><a class="btn" href="https://github.com/AbdullahShah99">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abdullah-shah-174b46283">LinkedIn</a></div></main>
+<footer>© 2026 Abdullah Shah</footer><script>
+const $=s=>document.querySelectorAll(s),B=$('[data-f]');
+B.forEach(b=>b.onclick=()=>{B.forEach(x=>x.setAttribute('aria-pressed',x===b));$('.p').forEach(p=>p.hidden=!!b.dataset.f&&p.dataset.c!==b.dataset.f)});
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}));$('.r').forEach(e=>o.observe(e))}else $('.r').forEach(e=>e.classList.add('in'));
+onscroll=()=>document.getElementById('bar').style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';
+onpointermove=e=>{document.body.style.setProperty('--x',e.pageX+'px');document.body.style.setProperty('--y',e.pageY+'px')};
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// no #work in the address bar
+$('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView();history.replaceState(null,'',location.pathname)});
+// highlight current section in nav
+if('IntersectionObserver' in window){const s=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$('nav span a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});$('#work,#skills,#about,#contact').forEach(e=>s.observe(e))}
+if(!calm){
+// typing line
+const W=['Web development','AI and machine learning','Network security'],t=document.getElementById('t');let w=0,n=W[0].length,d=-1;
+(function type(){n+=d;t.textContent=W[w].slice(0,n);let ms=d>0?80:40;if(n===0){d=1;w=(w+1)%W.length}else if(n===W[w].length){d=-1;ms=1800}setTimeout(type,ms)})();
+// count up stats
+$('.stats b').forEach(el=>{const end=parseFloat(el.textContent),suf=el.textContent.replace(/[\d.]/g,''),dec=end%1?2:0;let s;requestAnimationFrame(function f(now){s??=now;const k=Math.min((now-s)/1600,1);el.textContent=(end*(1-(1-k)**3)).toFixed(dec)+suf;if(k<1)requestAnimationFrame(f)})});
+// card tilt (mouse only)
+if(matchMedia('(hover:hover)').matches)$('.p').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateX(${-y*3}deg) rotateY(${x*3}deg)`};c.onpointerleave=()=>c.style.transform=''});
+}
+</script></body></html>
